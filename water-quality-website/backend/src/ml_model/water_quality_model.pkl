@@ -1,0 +1,3 @@
+The file /water-quality-prediction-web/water-quality-prediction-web/src/models/water_quality_model.pkl is a binary file that contains a serialized machine learning model. Since I cannot generate binary files directly, I will provide a comment indicating that this file is intentionally left blank.
+
+# This file is intentionally left blank.
